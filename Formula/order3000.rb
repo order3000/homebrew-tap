@@ -4,11 +4,11 @@
 # This is a TEMPLATE. The five `__…__` tokens below are substituted by
 # `apps/order3000/cli/scripts/release.sh` on every release:
 #
-#   0.18.4              ← `version` field of apps/order3000/cli/package.json
-#   9bb6a0188fa19460e7fadc67eeeebd0149e95fc5d3e3afdeea44e641b5ccf769     ← sha256 of order3000-darwin-arm64.tar.gz
-#   ccc96b3788c0dad10af2fd4392ad13c040d741ace834c915f76062e71277722a       ← sha256 of order3000-darwin-x64.tar.gz
-#   8758e03bfe87cec667024c6a199cd42bbe9565a1995f4dd5e80036e20960a5b2      ← sha256 of order3000-linux-arm64.tar.gz
-#   f358e9b9947fc3c88e936ef03771c39e223d3f9df3f08f0b186ba7a327a85fa0        ← sha256 of order3000-linux-x64.tar.gz
+#   0.18.5              ← `version` field of apps/order3000/cli/package.json
+#   649b0d4ce2882a1701197d782f83b969d45a4e954d748792904da52d8329af79     ← sha256 of order3000-darwin-arm64.tar.gz
+#   4e6f168112d893f8754d814f563bacea4772fc0b93399c3aeff85aa2b511727f       ← sha256 of order3000-darwin-x64.tar.gz
+#   1a1e6cfeae201b1b3d4622b2954e8087247515c5353fa6a6ea4d617d51080225      ← sha256 of order3000-linux-arm64.tar.gz
+#   cec23065a4edf9d1db301102acd3e944abb4c78a5346d2cf3c53a634f327d2eb        ← sha256 of order3000-linux-x64.tar.gz
 #
 # The substituted file is committed to `github.com/order3000/homebrew-tap`.
 # Hand-edits to this template are overwritten on every release; the
@@ -16,28 +16,28 @@
 class Order3000 < Formula
   desc "Agent-friendly command-line interface for the order3000 platform"
   homepage "https://github.com/order3000/cli"
-  version "0.18.4"
+  version "0.18.5"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/order3000/cli/releases/download/v#{version}/order3000-darwin-arm64.tar.gz"
-      sha256 "9bb6a0188fa19460e7fadc67eeeebd0149e95fc5d3e3afdeea44e641b5ccf769"
+      sha256 "649b0d4ce2882a1701197d782f83b969d45a4e954d748792904da52d8329af79"
     end
     on_intel do
       url "https://github.com/order3000/cli/releases/download/v#{version}/order3000-darwin-x64.tar.gz"
-      sha256 "ccc96b3788c0dad10af2fd4392ad13c040d741ace834c915f76062e71277722a"
+      sha256 "4e6f168112d893f8754d814f563bacea4772fc0b93399c3aeff85aa2b511727f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/order3000/cli/releases/download/v#{version}/order3000-linux-arm64.tar.gz"
-      sha256 "8758e03bfe87cec667024c6a199cd42bbe9565a1995f4dd5e80036e20960a5b2"
+      sha256 "1a1e6cfeae201b1b3d4622b2954e8087247515c5353fa6a6ea4d617d51080225"
     end
     on_intel do
       url "https://github.com/order3000/cli/releases/download/v#{version}/order3000-linux-x64.tar.gz"
-      sha256 "f358e9b9947fc3c88e936ef03771c39e223d3f9df3f08f0b186ba7a327a85fa0"
+      sha256 "cec23065a4edf9d1db301102acd3e944abb4c78a5346d2cf3c53a634f327d2eb"
     end
   end
 
